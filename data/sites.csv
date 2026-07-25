@@ -1,0 +1,7 @@
+site_id,name,type,primary_crop
+GH-1,Greenhouse North,greenhouse,Tomato
+GH-2,Greenhouse South,greenhouse,Tomato
+GH-3,Greenhouse East,greenhouse,Bell Pepper
+FARM-1,Open Field Alpha,farm,Cucumber
+FARM-2,Open Field Beta,farm,Bell Pepper
+PACK-1,Central Packing Station,packing_station,
